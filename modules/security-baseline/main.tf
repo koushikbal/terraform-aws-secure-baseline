@@ -60,7 +60,7 @@ data "aws_iam_policy_document" "audit_key" {
   }
 
   statement {
-    sid     = "CloudWatchLogs"
+    sid = "CloudWatchLogs"
     actions = [
       "kms:Encrypt*",
       "kms:Decrypt*",
@@ -440,7 +440,7 @@ resource "aws_iam_account_password_policy" "this" {
 # sign in with MFA. Put every human IAM user in it.
 data "aws_iam_policy_document" "require_mfa" {
   statement {
-    sid     = "AllowManageOwnMfa"
+    sid = "AllowManageOwnMfa"
     actions = [
       "iam:CreateVirtualMFADevice",
       "iam:EnableMFADevice",
@@ -457,8 +457,8 @@ data "aws_iam_policy_document" "require_mfa" {
   }
 
   statement {
-    sid         = "DenyEverythingElseWithoutMfa"
-    effect      = "Deny"
+    sid    = "DenyEverythingElseWithoutMfa"
+    effect = "Deny"
     not_actions = [
       "iam:CreateVirtualMFADevice",
       "iam:EnableMFADevice",

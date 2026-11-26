@@ -12,7 +12,7 @@ variable "log_retention_days" {
 variable "config_rules" {
   description = "AWS managed Config rules to turn on"
   type        = list(string)
-  default     = [
+  default = [
     "ROOT_ACCOUNT_MFA_ENABLED",
     "IAM_ROOT_ACCESS_KEY_CHECK",
     "IAM_USER_MFA_ENABLED",

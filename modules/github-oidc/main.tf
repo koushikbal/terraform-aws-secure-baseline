@@ -59,7 +59,7 @@ data "aws_iam_policy_document" "deploy" {
   }
 
   statement {
-    sid     = "EcrPush"
+    sid = "EcrPush"
     actions = [
       "ecr:BatchCheckLayerAvailability",
       "ecr:BatchGetImage",
@@ -72,7 +72,7 @@ data "aws_iam_policy_document" "deploy" {
   }
 
   statement {
-    sid     = "EcsTaskDefinitions"
+    sid = "EcsTaskDefinitions"
     actions = [
       "ecs:DescribeTaskDefinition",
       "ecs:RegisterTaskDefinition",
@@ -81,7 +81,7 @@ data "aws_iam_policy_document" "deploy" {
   }
 
   statement {
-    sid     = "EcsServices"
+    sid = "EcsServices"
     actions = [
       "ecs:DescribeServices",
       "ecs:UpdateService",
