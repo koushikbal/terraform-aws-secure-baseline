@@ -1,0 +1,15 @@
+region      = "ca-central-1"
+project     = "acme"
+github_repo = "koushikbal/cicd-github-actions-ecs"
+
+ecr_repository_arns = [
+  "arn:aws:ecr:ca-central-1:123456789012:repository/orders-api",
+]
+
+ecs_service_arns = [
+  "arn:aws:ecs:ca-central-1:123456789012:service/orders-dev/orders-api",
+]
+
+pass_role_arns = [
+  "arn:aws:iam::123456789012:role/ecsTaskExecutionRole",
+]
